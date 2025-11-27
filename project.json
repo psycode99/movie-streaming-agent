@@ -1,0 +1,14 @@
+{
+  "title": "Movie Streaming Agent",
+  "description": "The Movie Streaming Agent is an AI-powered movie recommendation tool that suggests films based on a user's mood or desired genre. It then automatically checks and displays the real-time streaming availability (subscription, rent, or buy) for each recommended movie across various platforms in the user's specific region.",
+  "categories": [
+    "AI Recommendation Engine",
+    "Movie Discovery",
+    "Streaming Availability Checker",
+    "Entertainment Search",
+    "Data Aggregation",
+    "Gemini",
+    "Google"
+  ],
+  "deltav": true
+}
